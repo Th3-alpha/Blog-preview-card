@@ -2,6 +2,12 @@
 
 This is my solution to the [Blog Preview Card challenge](https://www.frontendmentor.io/challenges/blog-preview-card-ckPaj01IcS) on Frontend Mentor.
 
+
+## Screenshot
+
+![Blog Preview Card Screenshot](screenshot.png)
+
+
 ## Overview
 
 A simple blog preview card built with HTML and CSS. The design includes an article illustration, category label, publication date, title, description, and author information.
