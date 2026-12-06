@@ -44,4 +44,4 @@ Through this project, I practised:
 
 ## Live Site
 
-[View Live Site](YOUR-LIVE-SITE-URL)
+[View Live Site](https://th3-alpha.github.io/Blog-preview-card/)
