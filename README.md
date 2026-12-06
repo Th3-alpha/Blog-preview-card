@@ -5,7 +5,7 @@ This is my solution to the [Blog Preview Card challenge](https://www.frontendmen
 
 ## Screenshot
 
-![Blog Preview Card Screenshot](screenshot.png)
+![Blog Preview Card Screenshot](Screenshot.png)
 
 
 ## Overview
